@@ -1,122 +1,117 @@
-<h1 align="center">Hi 👋, I'm Gayatri Pansare</h1>
-<h3 align="center">Aspiring SDE | Full-Stack & Android Developer | Competitive Programmer</h3>
+<h1 align="center">Hi there, I'm Gayatri Pansare 👋</h1>
+
+<h3 align="center">Information Technology Undergraduate | Python & Machine Learning | Full-Stack Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6A5ACD&center=true&vCenter=true&width=500&lines=B.Tech+IT+Student+%7C+CGPA+8.70;MERN+Stack+%7C+Android+%7C+AI+Projects;500%2B+DSA+Problems+Solved;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
+  🎓 3rd Year B.E. (IT) @ Sanjivani College of Engineering, Kopergaon &nbsp;|&nbsp;
+  🌱 Currently exploring Machine Learning, NLP & Applied AI
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gayatri-pansare-766637328/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:gayatripansare7125@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://leetcode.com/u/gayatri_pansare/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+### 🚀 About Me
 
-- 🎓 **B.Tech in Information Technology** — Sanjivani College of Engineering, Kopergaon (2024–2028) | CGPA: **8.70**
-- 💡 Passionate about building real-world, scalable applications
-- 🏆 500+ DSA problems solved across LeetCode, CodeChef & CodeForces
-- 📱 Built mobile apps, AI-powered platforms & full-stack web apps
-- 📫 Reach me at **gayatripansare7125@gmail.com**
-- 📍 Sinnar, Nashik, Maharashtra
+- 💻 Full-stack developer with hands-on experience in the **MERN stack**, **Kotlin/Android**, and **Firebase**
+- 🤖 Building practical **Machine Learning** projects — from regression models to NLP-driven recommendation systems
+- 📈 Data Analyst Intern @ **VIOS**
+- 🧩 Competitive programmer — **500+ problems solved** across LeetCode, CodeChef, and CodeForces
+- 📊 Comfortable across the full pipeline: data cleaning → model training → evaluation → deployment
+- 📫 Open to internships and collaborative projects in **Python, ML/AI, and full-stack development**
 
 ---
 
-## 🛠️ Tech Stack & Skills
+### 💼 Experience
+
+**Data Analyst Intern** — VIOS
+*August 2026 – September 2026*
+Working on real-world data analysis tasks, including data cleaning, exploratory analysis, and generating insights to support business/technical decisions.
+
+---
+
+### 🛠️ Tech Stack
 
 **Languages**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white">
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white">
+</p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Machine Learning & Data**
+<p>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+</p>
 
-**Web & Backend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Mobile & Database**
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+**Web & Mobile**
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white">
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black">
+</p>
 
 **Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-
----
-
-## 🚀 Projects
-
-### 🤖 [ToolSarthi — AI Tool Recommendation System](https://github.com/gayatripansare)
-> AI-powered platform that accepts natural language queries and returns a curated, ranked list of relevant AI tools.
-- Built with **MERN Stack** (MongoDB, Express.js, React.js, Node.js)
-- Integrated **Groq API + LLaMA LLM** for contextual AI-powered responses
-- Applies search, ranking & product discovery techniques used in e-commerce platforms
-
-### 📱 [ISKCON Mobile Application](https://github.com/gayatripansare)
-> Comprehensive mobile app for ISKCON Kopergaon with real-time push notifications and admin panel.
-- Built with **Kotlin + Firebase + Firestore + Cloudinary**
-- Admin panel for dynamic content management and image uploads
-- Multi-screen responsive UI with seamless navigation
-
-### 🗺️ [Travel Itinerary Planner](https://github.com/gayatripansare)
-> Travel planning app that calculates distance, fuel consumption and recommends nearby hotels.
-- Integrated **location-based services** for route optimization
-- Helps users plan trips and manage expenses efficiently
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white">
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white">
+</p>
 
 ---
 
-## 🏆 Achievements & Certifications
+### 🔥 Featured Projects
 
-| Achievement | Details |
-|---|---|
-| 🥈 College Hackathon | **2nd Place** — Cash prize & certificate of merit |
-| 💻 LeetCode | **200+ problems** solved · 3 Badges · 15+ Contests · Best Rank **~14,000** |
-| 💻 CodeChef | **430+ problems** solved · **1 Star** rating |
-| 💻 CodeForces | Rating **300+** · Consistent contest participant |
-| 📜 NPTEL | **DSA — Elite Category** |
-| 📜 GFG 360 | Data Structures & Algorithms |
-| 📜 freeCodeCamp | **Responsive Web Design** |
-| 📜 LeetCode | 2 Earned Badges |
+**[Hospital Bed Occupancy Predictor](https://github.com/yourusername/hospital-bed-occupancy-predictor)**
+Regression-based ML system predicting hospital bed occupancy from a Kaggle dataset — trained and compared multiple regression models (Linear Regression, Random Forest) and deployed as a live Flask web app.
+`Python` `scikit-learn` `Pandas` `Flask` `HTML/CSS`
+
+**[ToolSarthi — AI Tool Recommendation System](https://github.com/yourusername/toolsarthi)**
+Full-stack AI recommendation platform that parses natural-language queries and returns ranked, relevant results — powered by the Groq API and LLaMA LLM, with a dynamic MongoDB catalogue.
+`MongoDB` `Express.js` `React.js` `Node.js` `NLP` `LLM`
+
+**[ISKCON Mobile Application](https://github.com/yourusername/iskcon-app)**
+Full-featured Android app with a Firestore backend, admin content-management panel, Cloudinary image pipeline, and real-time push notifications.
+`Kotlin` `Firebase` `Firestore` `Cloudinary`
+
+**[Travel Itinerary Planner](https://github.com/yourusername/travel-itinerary-planner)**
+Travel-planning app computing distance and fuel consumption between locations, with route optimization and trip-expense tracking.
+`Python` `Location APIs`
 
 ---
 
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gayatripansare&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayatripansare&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gayatripansare&theme=tokyonight&hide_border=true" width="60%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&hide_border=true" />
 </p>
 
 ---
 
-## 📬 Connect With Me
+### 🏆 Achievements
 
-<p align="left">
-  <a href="https://linkedin.com/in/gayatri-pansare-766637328" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:gayatripansare7125@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/gayatripansare" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- 🥈 2nd Place — College-Level Hackathon (2nd Year, 2nd Semester)
+- 🧠 NPTEL — Data Structures & Algorithms (Elite Category)
+- 🎖️ GeeksforGeeks 360 — Data Structures & Algorithms
+- 📜 AI/ML & Deep Learning — Udemy & Infosys Springboard
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gayatripansare&label=Profile%20views&color=6A5ACD&style=flat" alt="profile views" />
-</p>
-
-<p align="center">⭐️ <i>If you like my work, give a star to my repos!</i> ⭐️</p>
+<p align="center"><i>Thanks for stopping by! Feel free to explore my repos or connect with me.</i></p>
